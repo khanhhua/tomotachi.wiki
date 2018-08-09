@@ -1,6 +1,8 @@
 # KoaJS with Babel-node support
 ## Leveraged features:
 * Async/Await helps flatten code structure
+* Quick and simple Json-RPC implementation
+* Transparent error handling flows
 
 # Swagger and Swagger UI
 ## Leveraged features:
